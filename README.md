@@ -9,6 +9,11 @@ Proyecto de ejemplos básicos de Python.
 - `sp_download.py` — Descarga datos del índice S&P 500 (`^GSPC`) desde Yahoo Finance para una fecha específica.
 - `multiplicar.py` — (Archivo existente, propósito por definir).
 
+## Carpeta ejercicios
+
+- `generar_informe.py` — Script que genera un PDF informativo sobre salud masculina.
+- `salud_masculina.pdf` — Documento con información sobre fortalecimiento, nutrición y mejoramiento vascular (con descargo de responsabilidad).
+
 ## Uso
 
 ```bash
